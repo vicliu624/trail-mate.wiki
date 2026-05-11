@@ -24,6 +24,7 @@
 - [[16. Roadmap]]
 - [[17. Contributing]]
 - [[18. License and Third-Party]]
+- [[19. GPS Setting Guide]]
 
 **中文**
 
