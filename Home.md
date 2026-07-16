@@ -2,13 +2,13 @@
 
 **Language:** English. Chinese version: [[Home (中文)]]
 
-Trail Mate is an offline-first device and software system for outdoor small-team coordination. It is built around low-power handheld devices and covers device firmware, protocol interoperability, offline maps, device UI, hardware adaptation, and companion desktop tooling over USB HostLink. This wiki is meant to explain what the project is trying to do, where its boundaries are, how to use it, and how to maintain or extend it without losing the original design intent.
+Trail Mate is an independent MCU-class handheld terminal that is close to a decentralized phone. Anonymous operation, decentralization, offline operation, and TAK awareness are its four core capabilities. Identity, contacts, messages, positioning, offline maps, tracks, markers, and collaboration live on the device; phones, cloud services, and desktop tools are optional rather than prerequisites.
 
 ## Three Questions First
 
 ### What is this project
 
-Trail Mate is not a generic LoRa gadget project, and it is not just “Meshtastic with a different UI”. It is closer to a compact field system for disconnected environments: when there is no cellular coverage and relying on a phone is inconvenient or unrealistic, the device should still let a small team read a map, know where they and their teammates are, exchange short messages, and share assembly points, tracks, or field status when needed.
+Trail Mate is not a generic LoRa gadget or “Meshtastic with a different UI”. It is close to a decentralized phone: identity and data remain local, and without cellular service, Internet access, or another phone, users can still manage contacts, read maps, exchange messages, and share position or field awareness within authorized relationships.
 
 Today the project mainly targets ESP32- and nRF52-class devices, while also leaving room for larger touch targets and desktop companion workflows. In addition to Meshtastic and MeshCore, it provides a device-side `Reticulum` mode with LXMF messaging and integrated LoRa, Wi-Fi TCP Client, and AutoInterface carriers. The point is stable access for outdoor collaboration, not collecting protocol names.
 
@@ -16,7 +16,7 @@ Today the project mainly targets ESP32- and nRF52-class devices, while also leav
 
 Trail Mate is not trying to answer “how many features can fit on LoRa”. It is trying to answer a more specific question: when a team moves into mountains, forest, remote work sites, patrol routes, or other weak-network environments, how can they still complete the most important coordination tasks under tight limits on battery, bandwidth, screen size, and input methods.
 
-That is why the project prioritizes offline maps, text communication, position sharing, team views, track handling, and practical troubleshooting paths. It does not prioritize cloud-heavy workflows, flashy interaction, or generic features that do not materially improve field coordination. The project favors something that is understandable, dependable, and operationally useful over something that merely looks feature-rich.
+That is why anonymous operation, decentralization, offline operation, and TAK are the four product pillars. Maps, messaging, contacts, controlled position sharing, Team, tracks, and diagnosis are parts of those pillars rather than a loose feature list. The MCU feature set is defined and will not expand through new major product domains.
 
 ### What should a first-time user read first
 
@@ -33,9 +33,9 @@ If you are developing, adapting a new board, or debugging interoperability, cont
 
 ## Project Positioning
 
-Trail Mate is built around one core scenario: outdoor small teams coordinating under disconnected conditions. It is not a general-purpose IoT controller, and it is not a phone accessory that assumes the real workflow lives elsewhere. The device itself is expected to handle map reading, communication, status confirmation, and basic input. That design choice drives the whole project.
+Trail Mate is an independent MCU terminal close to a decentralized phone, with disconnected personal communication and small-team awareness as its main scenario. It is not a general IoT controller or a phone accessory. The device owns identity, contacts, and data and performs mapping, communication, positioning, state confirmation, and input itself.
 
-It also explains the trade-offs. Maps are offline-first and north-up. Communication focuses on text and position-oriented data. Team features revolve around joining, member visibility, team waypoints, and assembly points. Hardware adaptation favors stable radio behavior, independent input, battery life, and maintainability. Some capabilities come directly from protocol interoperability, while others are project-specific extensions for field coordination. The wiki calls out that difference explicitly.
+The four core capabilities are anonymous operation, decentralization, offline operation, and TAK. TAK here means the on-device team/tactical awareness loop; it does not automatically claim ATAK, WinTAK, or CoT interoperability. Maps, messaging, position, Team, and protocol access must serve these pillars, and maintenance may not turn position sharing into default-public or cloud-dependent reporting.
 
 ## Core Capabilities
 
@@ -47,9 +47,9 @@ Devices can read offline tiles from SD card. The current map layout revolves aro
 
 Trail Mate supports Meshtastic, MeshCore, and device-side Reticulum. Reticulum includes an on-device LXMF loop for direct and shared-destination chat, discovery and paths, the Network view, bounded Nomad/Micron pages, and Trail Mate Team appdata over LoRa or IP interfaces. Interoperability is not complete desktop parity and the device does not mix all protocols automatically. USB RNode/KISS is an advanced external-host HostLink capability, not a fourth protocol in the settings selector.
 
-### Team coordination
+### TAK and Team coordination
 
-Team mode is one of the project’s main differentiators. Nearby team formation currently uses `ESP-NOW` for pairing and TeamKey exchange, then shifts to `LoRa` for runtime team communication. Team chat, member lists, shared positions, team waypoints, assembly points, map views, and track snapshots are organized around one practical goal: keeping a field team visible to itself, able to coordinate, and able to reconstruct what happened later.
+TAK is one of the product’s core capabilities. Nearby team formation uses `ESP-NOW` for pairing and TeamKey exchange, then shifts to `LoRa` for runtime communication. Team chat, member lists, controlled position sharing, waypoints, assembly points, map views, and track snapshots form one on-device awareness loop rather than optional pages around chat.
 
 ### Hardware adaptation and companion tools
 
@@ -67,7 +67,7 @@ If you want a device system that can still provide positioning, short-message co
 
 It is also relevant for developers interested in offline maps, LoRa protocol interoperability, limited-device UI, and multi-hardware support on ESP32- and nRF52-class hardware.
 
-If your expectation is high-bandwidth multimedia communication, a full smartphone replacement, or a workflow centered on cloud services and always-on public networking, this project is not trying to meet that need.
+If you expect cellular-smartphone broadband media, an app store, public social networking, or a cloud-dependent coordination platform, this project is not trying to meet that need. “Close to a decentralized phone” describes local ownership of identity, communication, contacts, position, and awareness; it does not recreate the mobile Internet.
 
 ## Wiki Navigation
 
@@ -94,7 +94,7 @@ If your expectation is high-bandwidth multimedia communication, a full smartphon
 - `[[10. Codebase Overview]]`: repository layout, module responsibilities, and where to look first.
 - `[[11. Architecture]]`: system layering, protocol adaptation, board adaptation, and data boundaries.
 - `[[12. Design Decisions]]`: why the project keeps certain capabilities and avoids others.
-- `[[16. Roadmap]]`: current direction, active lines of work, and areas not currently prioritized.
+- `[[16. Roadmap]]`: maintenance scope, non-negotiable constraints, and review rules after MCU feature freeze.
 - `[[17. Contributing]]`: contribution boundaries for issues, PRs, docs, and hardware adaptation.
 - `[[18. License and Third-Party]]`: license, commercial-use caveats, and map-resource boundaries.
 
