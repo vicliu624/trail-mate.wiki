@@ -4,6 +4,8 @@
 
 Trail Mate is an independent MCU-class handheld terminal that is close to a decentralized phone. Anonymous operation, decentralization, offline operation, and TAK awareness are its four core capabilities. Identity, contacts, messages, positioning, offline maps, tracks, markers, and collaboration live on the device; phones, cloud services, and desktop tools are optional rather than prerequisites.
 
+It begins with distrust of an application ecosystem in which identity, communication, location, relationships, and behavior accumulate inside a few platforms. People are asked to extend more trust while receiving less ability to observe, challenge, or leave. Trail Mate reduces the number of centers required for basic communication and returns part of digital ownership and decision-making to the person carrying the edge device. See [[0. Why This Exists#Why We Built It|Why We Built It]].
+
 ## Three Questions First
 
 ### What is this project
