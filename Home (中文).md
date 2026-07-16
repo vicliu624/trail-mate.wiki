@@ -10,7 +10,7 @@ Trail Mate 是一个面向户外小队协作的离线优先设备与软件体系
 
 Trail Mate 不是泛化的 LoRa 玩具，也不是“给 Meshtastic 换一个界面”。它更接近一套面向离网现场的小型协作系统：在没有蜂窝网络、也不适合依赖手机的时候，让队伍成员仍然能够看地图、知道自己和同伴在哪里、收发短消息，并在必要时共享集合点、轨迹和现场状态。
 
-项目当前主要落在 ESP32 / nRF52 级设备上，同时保留向大屏触控终端和桌面上位机扩展的路径。协议上不只兼容 Meshtastic 与 MeshCore，也已经接入了基于 Reticulum-compatible RNode 载体的 `LXMF` 设备端模式和 `RNode Bridge` 主机桥接模式。但这里的重点仍然是“为户外协作提供稳定接入”，而不是把各种协议能力无差别堆在一起。
+项目当前主要落在 ESP32 / nRF52 级设备上，同时保留向大屏触控终端和桌面上位机扩展的路径。协议上除 Meshtastic 与 MeshCore 外，也已经提供设备端 `Reticulum` 模式。它在同一个运行时中提供 LXMF 消息，并可使用集成 LoRa、Wi-Fi TCP Client 与 AutoInterface。这里的重点仍然是“为户外协作提供稳定接入”，而不是把各种协议能力无差别堆在一起。
 
 ### 它解决什么问题
 
@@ -45,7 +45,7 @@ Trail Mate 的核心场景是“户外小队在离网条件下的协作”，不
 
 ### 通信与协议兼容
 
-Trail Mate 当前支持通过 LoRa 进行文本通信，并兼容 Meshtastic、MeshCore，以及基于 Reticulum-compatible RNode 载体的 `LXMF` / `RNode Bridge` 路径。这里要特别注意边界：协议兼容不等于完整覆盖每一种原生上层能力，当前也不是把多种协议自动混跑成一个统一网络，而是按配置选择实际使用的协议角色。其中 `LXMF` 是设备端原生 Reticulum/LXMF 模式，`RNode Bridge` 则是面向外部 Reticulum 主机的调制解调器 / 桥接模式。比如项目已经具备团队内部的航点 / 集合点能力，但与 Meshtastic 原生 waypoint 的协议级互操作目前仍待补充。
+Trail Mate 当前支持 Meshtastic、MeshCore 和设备端 Reticulum。Reticulum 模式中的 LXMF 私聊、shared-destination 群聊、发现、路径、Network 页面、有限 Nomad/Micron 页面和 Team appdata 已经形成设备端闭环，并可使用 LoRa 或 IP 接口。协议兼容不等于完整覆盖每一种上游桌面能力，当前也不会把多种协议自动混跑成一个统一网络。USB RNode/KISS 是供外部主机使用的高级 HostLink 能力，不是设置页中的第四种协议。
 
 ### 小队协作能力
 
@@ -83,7 +83,7 @@ Trail Mate 不是只跑在单一开发板上的固件。仓库里已经存在多
 ### 面向理解通信与协作
 
 - `[[4. Protocols & Data (中文)]]`：Meshtastic、MeshCore、Reticulum/LXMF 与项目自定义扩展之间的边界。
-- `[[4.1 Reticulum, LXMF and RNode Bridge (中文)]]`：设备端 `LXMF` 与 `RNode Bridge` 的角色区别、当前实现范围和使用边界。
+- `[[4.1 Reticulum, LXMF and RNode Bridge (中文)]]`：设备端 Reticulum 的功能、接口、配置、存储和兼容边界。
 - `[[6. Trail Mate Center (中文)]]`：上位机工具与设备端的关系。
 - `[[7. Team Features (中文)]]`：位置共享、消息、兴趣点和队员视图。
 - `[[8. UI Overview (中文)]]`：主要页面、输入方式和不同设备上的交互差异。

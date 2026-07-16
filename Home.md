@@ -10,7 +10,7 @@ Trail Mate is an offline-first device and software system for outdoor small-team
 
 Trail Mate is not a generic LoRa gadget project, and it is not just “Meshtastic with a different UI”. It is closer to a compact field system for disconnected environments: when there is no cellular coverage and relying on a phone is inconvenient or unrealistic, the device should still let a small team read a map, know where they and their teammates are, exchange short messages, and share assembly points, tracks, or field status when needed.
 
-Today the project mainly targets ESP32- and nRF52-class devices, while also leaving room for larger touch targets and desktop companion workflows. On the protocol side it supports more than Meshtastic and MeshCore. The repository already includes device-side `LXMF` mode and `RNode Bridge` mode on top of an RNode-compatible carrier path. The point, however, is still stable access for outdoor collaboration, not collecting as many protocol names as possible.
+Today the project mainly targets ESP32- and nRF52-class devices, while also leaving room for larger touch targets and desktop companion workflows. In addition to Meshtastic and MeshCore, it provides a device-side `Reticulum` mode with LXMF messaging and integrated LoRa, Wi-Fi TCP Client, and AutoInterface carriers. The point is stable access for outdoor collaboration, not collecting protocol names.
 
 ### What problem does it solve
 
@@ -45,7 +45,7 @@ Devices can read offline tiles from SD card. The current map layout revolves aro
 
 ### Communication and protocol interoperability
 
-Trail Mate currently supports LoRa-based text communication across several protocol roles: Meshtastic, MeshCore, device-side `LXMF`, and `RNode Bridge`. The important boundary is that interoperability is not the same thing as full feature parity with every upstream ecosystem, and it is not an automatic multi-protocol mesh that mixes everything together at runtime. `LXMF` is a native device-side Reticulum/LXMF mode. `RNode Bridge` is a modem and bridge role for an external Reticulum host. Team waypoints and assembly points already exist inside Trail Mate, but Meshtastic native waypoint interoperability is still not complete.
+Trail Mate supports Meshtastic, MeshCore, and device-side Reticulum. Reticulum includes an on-device LXMF loop for direct and shared-destination chat, discovery and paths, the Network view, bounded Nomad/Micron pages, and Trail Mate Team appdata over LoRa or IP interfaces. Interoperability is not complete desktop parity and the device does not mix all protocols automatically. USB RNode/KISS is an advanced external-host HostLink capability, not a fourth protocol in the settings selector.
 
 ### Team coordination
 
@@ -83,7 +83,7 @@ If your expectation is high-bandwidth multimedia communication, a full smartphon
 ### Communication and collaboration
 
 - `[[4. Protocols & Data]]`: the boundary between Meshtastic, MeshCore, Reticulum/LXMF, and project-specific extensions.
-- `[[4.1 Reticulum, LXMF and RNode Bridge]]`: how device-side `LXMF` differs from `RNode Bridge`.
+- `[[4.1 Reticulum, LXMF and RNode Bridge]]`: Reticulum features, interfaces, configuration, storage, and compatibility boundaries.
 - `[[6. Trail Mate Center]]`: the relationship between the device and the companion desktop tool.
 - `[[7. Team Features]]`: shared position, team waypoints, team state, and why Team is not just chat.
 - `[[8. UI Overview]]`: major pages, input methods, and device-specific interaction differences.
