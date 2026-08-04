@@ -8,6 +8,7 @@
 - [[2. Supported Hardware]]
 - [[3. Installation & Flashing]]
 - [[3.5 Configuration Guide]]
+- [[3.6 Settings Backup and Restore]]
 - [[4. Protocols & Data]]
 - [[4.1 Reticulum, LXMF and RNode Bridge]]
 - [[5. Offline Maps]]
@@ -24,7 +25,7 @@
 - [[16. Roadmap]]
 - [[17. Contributing]]
 - [[18. License and Third-Party]]
-- [[19. GPS Setting Guide]]
+- [[19.-GPS-Setting-Guide|GPS Setting Guide]]
 
 **中文**
 
@@ -34,6 +35,7 @@
 - [[2. Supported Hardware (中文)]]
 - [[3. Installation & Flashing (中文)]]
 - [[3.5 Configuration Guide (中文)]]
+- [[3.6 设置备份与还原]]
 - [[4. Protocols & Data (中文)]]
 - [[4.1 Reticulum, LXMF and RNode Bridge (中文)]]
 - [[5. Offline Maps (中文)]]

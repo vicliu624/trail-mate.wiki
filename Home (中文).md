@@ -12,7 +12,7 @@ Trail Mate 是一个运行在 MCU 级手持硬件上的、接近去中心化手�
 
 Trail Mate 不是泛化的 LoRa 玩具，也不是“给 Meshtastic 换一个界面”。它接近一台去中心化手机：身份和数据由本机持有，没有蜂窝网络、互联网或手机时，用户仍能看地图、管理联系人、收发消息，并按授权关系共享位置和现场态势。
 
-项目当前主要落在 ESP32 / nRF52 级设备上，同时保留向大屏触控终端和桌面上位机扩展的路径。协议上除 Meshtastic 与 MeshCore 外，也已经提供设备端 `Reticulum` 模式。它在同一个运行时中提供 LXMF 消息，并可使用集成 LoRa、Wi-Fi TCP Client 与 AutoInterface。这里的重点仍然是“为户外协作提供稳定接入”，而不是把各种协议能力无差别堆在一起。
+项目当前覆盖 ESP32 / nRF52 固件以及 Linux shell。嵌入式路线包括键盘优先、资源受限单色屏和大屏触控设备；仓库同时已有可构建的 GTK uConsole、Linux 模拟器与 Cardputer Zero 适配路线。协议上除 Meshtastic 与 MeshCore 外，也已经提供设备端 `Reticulum` 模式。它在同一个运行时中提供 LXMF 消息，并可使用集成 LoRa、Wi-Fi TCP Client 与 AutoInterface。这里的重点仍然是“为户外协作提供稳定接入”，而不是把各种协议能力无差别堆在一起。
 
 ### 它解决什么问题
 
@@ -29,7 +29,8 @@ Trail Mate 解决的不是“如何在 LoRa 上塞进更多功能”，而是更
 3. `[[2. Supported Hardware (中文)]]`：确认你手上的设备能不能跑、成熟度如何、有哪些已知问题。
 4. `[[3. Installation & Flashing (中文)]]`：需要完整刷机、驱动、分区和资源文件说明时看这里。
 5. `[[3.5 Configuration Guide (中文)]]`：理解协议、region、功率、GPS、地图和调试项会带来什么影响。
-6. `[[5. Offline Maps (中文)]]`：准备离线瓦片、等高线、KML/轨迹和 SD 卡目录结构时看这里。
+6. `[[3.6 设置备份与还原]]`：迁移已验证配置，并了解 SD 快照明确不包含哪些数据。
+7. `[[5. Offline Maps (中文)]]`：准备离线瓦片、等高线、KML/轨迹和 SD 卡目录结构时看这里。
 
 如果你准备开发、适配新硬件或排查协议问题，继续看 `[[4. Protocols & Data (中文)]]`、`[[4.1 Reticulum, LXMF and RNode Bridge (中文)]]`、`[[9. Build from Source (中文)]]`、`[[10. Codebase Overview (中文)]]`、`[[11. Architecture (中文)]]`、`[[13. FAQ (中文)]]`、`[[14. Troubleshooting (中文)]]` 和 `[[15. Logging and Debugging (中文)]]`。如果你关心项目后续走向、协作边界和许可证约束，再看 `[[16. Roadmap (中文)]]`、`[[17. Contributing (中文)]]` 和 `[[18. License and Third-Party (中文)]]`。
 
@@ -59,6 +60,11 @@ Trail Mate 不是只跑在单一开发板上的固件。仓库里已经存在多
 
 ## 当前完成度
 
+### 平台范围更新
+
+嵌入式野外使用的主参考目标仍是 T-LoRa-Pager SX1262 与 T-Deck；但仓库目前也有可构建的 Linux 模拟器和 GTK uConsole，以及仍待硬件验证的 Cardputer Zero 适配路径。目标矩阵会分别说明构建入口、产品成熟度与尚未完成的硬件验证，不能把三者混为一谈。
+
+
 当前最适合日常试用和功能验证的目标仍然是 `LILYGO T-LoRa-Pager (SX1262)` 与 `LILYGO T-Deck`。这两条路径覆盖了项目当前最核心的地图、聊天和共享 UI 能力，也是理解系统现状的最好入口。
 
 `GAT562 Mesh EVB Pro` 已作为资源受限、单色界面和中继/维护场景的重要目标接入，但部分能力会因 RAM 和硬件条件被裁剪。`T-Deck Pro`、`T-Watch S3`、`M5Stack Tab5` 和 `T-Display P4` 已有构建或 bring-up 路径，不过成熟度并不一致，更适合作为设备适配、布局验证或大屏路线演进的入口，而不是默认推荐给第一次试用项目的人。
@@ -80,6 +86,7 @@ Trail Mate 不是只跑在单一开发板上的固件。仓库里已经存在多
 - `[[2. Supported Hardware (中文)]]`：设备支持状态与已知问题。
 - `[[3. Installation & Flashing (中文)]]`：刷机、驱动、资源文件和首次初始化。
 - `[[3.5 Configuration Guide (中文)]]`：协议、无线、GPS、地图和调试配置项的实际影响。
+- `[[3.6 设置备份与还原]]`：可携带的受支持设置备份、恢复顺序和排除项。
 - `[[5. Offline Maps (中文)]]`：离线地图、瓦片格式、目录结构和常见显示问题。
 
 ### 面向理解通信与协作

@@ -12,7 +12,7 @@ It begins with distrust of an application ecosystem in which identity, communica
 
 Trail Mate is not a generic LoRa gadget or “Meshtastic with a different UI”. It is close to a decentralized phone: identity and data remain local, and without cellular service, Internet access, or another phone, users can still manage contacts, read maps, exchange messages, and share position or field awareness within authorized relationships.
 
-Today the project mainly targets ESP32- and nRF52-class devices, while also leaving room for larger touch targets and desktop companion workflows. In addition to Meshtastic and MeshCore, it provides a device-side `Reticulum` mode with LXMF messaging and integrated LoRa, Wi-Fi TCP Client, and AutoInterface carriers. The point is stable access for outdoor collaboration, not collecting protocol names.
+Today the project spans ESP32 and nRF52 firmware as well as Linux shells. The embedded routes cover keyboard-first, small monochrome, and large touch devices; the repository also contains an active GTK uConsole shell, a Linux simulator, and a Cardputer Zero adaptation path. In addition to Meshtastic and MeshCore, it provides a device-side `Reticulum` mode with LXMF messaging and integrated LoRa, Wi-Fi TCP Client, and AutoInterface carriers. The point is stable access for outdoor collaboration, not collecting protocol names.
 
 ### What problem does it solve
 
@@ -29,7 +29,8 @@ If this is your first time touching Trail Mate, this reading order works well:
 3. `[[2. Supported Hardware]]`: check whether your device is actually a good entry target and what caveats it has.
 4. `[[3. Installation & Flashing]]`: use this when you need the full flashing, driver, partition, or resource-placement workflow.
 5. `[[3.5 Configuration Guide]]`: understand what protocol, region, carrier settings, GPS, map, and debug options really change.
-6. `[[5. Offline Maps]]`: use this when preparing SD-card tiles, contour layers, KML routes, or track files.
+6. `[[3.6 Settings Backup and Restore]]`: move a working supported configuration safely and understand the SD snapshot’s exclusions.
+7. `[[5. Offline Maps]]`: use this when preparing SD-card tiles, contour layers, KML routes, or track files.
 
 If you are developing, adapting a new board, or debugging interoperability, continue with `[[4. Protocols & Data]]`, `[[4.1 Reticulum, LXMF and RNode Bridge]]`, `[[9. Build from Source]]`, `[[10. Codebase Overview]]`, `[[11. Architecture]]`, `[[13. FAQ]]`, `[[14. Troubleshooting]]`, and `[[15. Logging and Debugging]]`. For project direction, collaboration boundaries, and licensing, see `[[16. Roadmap]]`, `[[17. Contributing]]`, and `[[18. License and Third-Party]]`.
 
@@ -59,9 +60,14 @@ Trail Mate is not a firmware for one board only. The repository already includes
 
 ## Current Maturity
 
-The most practical daily-use and validation targets remain `LILYGO T-LoRa-Pager (SX1262)` and `LILYGO T-Deck`. Those two paths cover the project’s most complete map, chat, and sharing UI loops today, and they are the best starting point for understanding how the system actually behaves.
+### Platform scope update
 
-`GAT562 Mesh EVB Pro` is also an important target, but as a deliberately trimmed, resource-constrained monochrome route. `T-Deck Pro`, `T-Watch S3`, `M5Stack Tab5`, and `T-Display P4` all have repository integration or bring-up paths, but they do not all have the same maturity level. In Trail Mate, “there is a build target” does not mean “every device supports the same surface area”.
+The embedded field-reference targets remain T-LoRa-Pager SX1262 and T-Deck. The current repository also has active Linux simulator and GTK uConsole build routes, plus a Cardputer Zero adaptation path. The target matrix distinguishes build availability from product maturity and from pending hardware validation.
+
+
+For embedded field use, the most practical daily-use and validation targets remain `LILYGO T-LoRa-Pager (SX1262)` and `LILYGO T-Deck`. Those two paths cover the project’s most complete map, chat, and sharing UI loops today, and they are the best starting point for understanding the handheld system. They are not, however, the whole system boundary: Linux is now an active engineering route, rather than merely a future placeholder.
+
+`GAT562 Mesh EVB Pro` and `T-Echo-Lite-KeyShield` are important resource-constrained nRF52 routes. `T-Deck Pro`, `T-Watch S3`, `M5Stack Tab5`, `T-Display P4 TFT`, `T-Display P4 AMOLED`, and Cardputer Zero have different levels of integration or hardware-validation evidence. The Linux simulator and GTK uConsole shell have active build routes. In Trail Mate, “there is a build target” does not mean “every device supports the same surface area” or has completed hardware validation.
 
 ## Who It Is For
 
@@ -80,6 +86,7 @@ If you expect cellular-smartphone broadband media, an app store, public social n
 - `[[2. Supported Hardware]]`: support status and known hardware caveats.
 - `[[3. Installation & Flashing]]`: flashing, drivers, resources, and first initialization.
 - `[[3.5 Configuration Guide]]`: what protocol, wireless, GPS, map, and debug settings actually change.
+- `[[3.6 Settings Backup and Restore]]`: portable supported-settings backup, restore order, and exclusions.
 - `[[5. Offline Maps]]`: offline maps, tile format, directory structure, and common display problems.
 
 ### Communication and collaboration
