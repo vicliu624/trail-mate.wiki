@@ -29,7 +29,7 @@ If this is your first time touching Trail Mate, this reading order works well:
 3. `[[2. Supported Hardware]]`: check whether your device is actually a good entry target and what caveats it has.
 4. `[[3. Installation & Flashing]]`: use this when you need the full flashing, driver, partition, or resource-placement workflow.
 5. `[[3.5 Configuration Guide]]`: understand what protocol, region, carrier settings, GPS, map, and debug options really change.
-6. `[[3.6 Settings Backup and Restore]]`: move a working supported configuration safely and understand the SD snapshot’s exclusions.
+6. `[[3.6 Settings Backup and Restore|3.6 SD Configuration Lifecycle and Reset]]`: understand SD-first authority, recovery, and factory-reset behavior.
 7. `[[5. Offline Maps]]`: use this when preparing SD-card tiles, contour layers, KML routes, or track files.
 
 If you are developing, adapting a new board, or debugging interoperability, continue with `[[4. Protocols & Data]]`, `[[4.1 Reticulum, LXMF and RNode Bridge]]`, `[[9. Build from Source]]`, `[[10. Codebase Overview]]`, `[[11. Architecture]]`, `[[13. FAQ]]`, `[[14. Troubleshooting]]`, and `[[15. Logging and Debugging]]`. For project direction, collaboration boundaries, and licensing, see `[[16. Roadmap]]`, `[[17. Contributing]]`, and `[[18. License and Third-Party]]`.
@@ -86,7 +86,7 @@ If you expect cellular-smartphone broadband media, an app store, public social n
 - `[[2. Supported Hardware]]`: support status and known hardware caveats.
 - `[[3. Installation & Flashing]]`: flashing, drivers, resources, and first initialization.
 - `[[3.5 Configuration Guide]]`: what protocol, wireless, GPS, map, and debug settings actually change.
-- `[[3.6 Settings Backup and Restore]]`: portable supported-settings backup, restore order, and exclusions.
+- `[[3.6 Settings Backup and Restore|3.6 SD Configuration Lifecycle and Reset]]`: SD working-configuration authority, recovery, and reset behavior.
 - `[[5. Offline Maps]]`: offline maps, tile format, directory structure, and common display problems.
 
 ### Communication and collaboration

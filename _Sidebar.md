@@ -8,7 +8,7 @@
 - [[2. Supported Hardware]]
 - [[3. Installation & Flashing]]
 - [[3.5 Configuration Guide]]
-- [[3.6 Settings Backup and Restore]]
+- [[3.6 Settings Backup and Restore|3.6 SD Configuration Lifecycle and Reset]]
 - [[3.7 SD-Editable Working Configuration (TMS)]]
 - [[4. Protocols & Data]]
 - [[4.1 Reticulum, LXMF and RNode Bridge]]
