@@ -27,3 +27,6 @@
 - [[17. Contributing]]
 - [[18. License and Third-Party]]
 - [[19.-GPS-Setting-Guide|GPS Setting Guide]]
+- [[20. Geocaching Developer Guide]]
+- [[20.1 Geocaching Wire Format and Signed Records]]
+- [[20.2 Geocaching Discovery and Directory Operations]]
