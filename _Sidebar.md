@@ -31,3 +31,6 @@
 - [[20. Geocaching Developer Guide]]
 - [[20.1 Geocaching Wire Format and Signed Records]]
 - [[20.2 Geocaching Discovery and Directory Operations]]
+- [[20.3 Geocaching Integration Examples and Conformance]]
+- [[20.4 Geocaching GPX and Offline Storage]]
+- [[20.5 Geocaching Directory Deployment and Verification]]
