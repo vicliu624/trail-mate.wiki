@@ -14,6 +14,7 @@
 - [[4.1 Reticulum, LXMF and RNode Bridge]]
 - [[5. Offline Maps]]
 - [[6. Trail Mate Center]]
+- [[6.1 Creating a Map Pack with Center]]
 - [[7. Team Features]]
 - [[8. UI Overview]]
 - [[9. Build from Source]]
