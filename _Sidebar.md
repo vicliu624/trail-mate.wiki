@@ -12,6 +12,7 @@
 - [[3.7 SD-Editable Working Configuration (TMS)]]
 - [[4. Protocols & Data]]
 - [[4.1 Reticulum, LXMF and RNode Bridge]]
+- [[4.1.1 Reticulum Settings|Reticulum Discovery, Gateways and IFAC]]
 - [[5. Offline Maps]]
 - [[6. Trail Mate Center]]
 - [[6.1 Creating a Map Pack with Center]]
