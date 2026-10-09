@@ -15,7 +15,7 @@
 - [[4.1.1 Reticulum Settings|Reticulum Discovery, Gateways and IFAC]]
 - [[5. Offline Maps]]
 - [[6. Trail Mate Center]]
-- [[6.1 Creating a Map Pack with Center]]
+- [[6.1 Creating a Map Pack with Center|6.1 Legacy PNG/JSON Map Packs]]
 - [[6.2 TMAP Maps and Terrain|TMAP Maps and Text-Free Terrain]]
 - [[7. Team Features]]
 - [[8. UI Overview]]
