@@ -16,7 +16,7 @@
 - [[5. Offline Maps]]
 - [[6. Trail Mate Center]]
 - [[6.1 Creating a Map Pack with Center]]
-- [[6.2 TMAP Maps and Terrain|TMAP 制作与无文字地形]]
+- [[6.2 TMAP Maps and Terrain|TMAP Maps and Text-Free Terrain]]
 - [[7. Team Features]]
 - [[8. UI Overview]]
 - [[9. Build from Source]]
