@@ -36,3 +36,6 @@
 - [[20.3 Geocaching Integration Examples and Conformance]]
 - [[20.4 Geocaching GPX and Offline Storage]]
 - [[20.5 Geocaching Directory Deployment and Verification]]
+- [[21. Trails and Decentralized Sharing]]
+- [[22. Web Device Management]]
+- [[23. Device Identity and Sharing Privacy]]

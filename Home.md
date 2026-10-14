@@ -2,6 +2,28 @@
 
 **Language:** English.
 
+Trail Mate now brings together device-held identity, decentralized Geocaching,
+and KML trail sharing. The browser uses a connected device as its author: plug
+it in over USB, edit configuration or outdoor content, and authorize signatures
+without registering a website account. The computer carries browser Reticulum
+traffic; the device's selected chat/RF protocol does not determine this access.
+
+Start with [[21. Trails and Decentralized Sharing]], [[22. Web Device Management]],
+and [[23. Device Identity and Sharing Privacy]] for the new workflows. Your own
+drafts and device recordings remain distinct from trails shared by other authors.
+Use the map, directory-supplied administrative regions, or a copied publication ID
+to find shared trails.
+
+**Release status:** these new guides describe the 1.0.0 candidate. Final hardware
+publication acceptance and the public Device/Tracks pages are still pending.
+The public track directory currently supplies 242 country/region boundaries;
+first-level administrative data is not yet supplied. Check
+[Releases](https://github.com/vicliu624/trail-mate/releases) for published firmware.
+
+Independent directories and portable files reduce reliance on one account
+platform. Public routes, recording times and author identities can still be
+saved or analysed by recipients. Read the privacy guide before sharing.
+
 For third-party geocaching clients, publishers and directory operators, see [[20. Geocaching Developer Guide]] and [[20.1 Geocaching Wire Format and Signed Records]].
 
 For device network access, automatic gateway discovery, persistent failover and TCP IFAC setup, see [[4.1.1 Reticulum Settings|Reticulum Discovery, Gateways and IFAC]].
@@ -94,6 +116,13 @@ If you expect cellular-smartphone broadband media, an app store, public social n
 - `[[5. Offline Maps]]`: offline maps, tile format, directory structure, and common display problems.
 
 ### Communication and collaboration
+
+- [[21. Trails and Decentralized Sharing]]: your library, shared-map discovery,
+  trail details, KML maintenance, copyable IDs, publication and archiving.
+- [[22. Web Device Management]]: USB connection, readable configuration controls,
+  review, save/readback, backups and device identity maintenance.
+- [[23. Device Identity and Sharing Privacy]]: device custody, independent
+  gateways/directories, local data and the visibility of public sharing.
 
 - `[[4. Protocols & Data]]`: the boundary between Meshtastic, MeshCore, Reticulum/LXMF, and project-specific extensions.
 - `[[4.1 Reticulum, LXMF and RNode Bridge]]`: Reticulum features, interfaces, configuration, storage, and compatibility boundaries.
