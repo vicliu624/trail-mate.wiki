@@ -39,3 +39,4 @@
 - [[21. Trails and Decentralized Sharing]]
 - [[22. Web Device Management]]
 - [[23. Device Identity and Sharing Privacy]]
+- [[24. Offline Navigation and Map Controls]]

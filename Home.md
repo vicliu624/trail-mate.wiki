@@ -14,10 +14,15 @@ drafts and device recordings remain distinct from trails shared by other authors
 Use the map, directory-supplied administrative regions, or a copied publication ID
 to find shared trails.
 
+For device-side route calculation, saved navigation plans, POI endpoint search,
+the separate Map Menu/Team menus and touch Help dismissal, see
+[[24. Offline Navigation and Map Controls]]. Its latest firmware changes still
+require physical acceptance.
+
 **Release status:** these new guides describe the 1.0.0 candidate. Final hardware
 publication acceptance and the public Device/Tracks pages are still pending.
-The public track directory currently supplies 242 country/region boundaries;
-first-level administrative data is not yet supplied. Check
+The global discovery catalog described in the trail guide contains 251
+country/region parents and 4,596 first-level administrative units. Check
 [Releases](https://github.com/vicliu624/trail-mate/releases) for published firmware.
 
 Independent directories and portable files reduce reliance on one account
