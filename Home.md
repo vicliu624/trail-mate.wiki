@@ -2,6 +2,19 @@
 
 **Language:** English.
 
+## Start with an offline route
+
+Trail Mate 1.0.0 combines maps, route planning and field messaging on a handheld.
+Prepare the area in Center, choose an origin and destination in Tracker, save a
+`.tmroute` plan, then follow it in Map without an Internet connection. See
+[[24. Offline Navigation and Map Controls]] for the full workflow and board limits.
+
+The browser can manage device settings, maintain Geocaches and publish signed
+trails under your device identity. Those workflows are explained in
+[[21. Trails and Decentralized Sharing]], [[22. Web Device Management]] and
+[[23. Device Identity and Sharing Privacy]]. For the new widget screen, Pager
+keys, MP3 playback and radio/brightness controls, see [[25. Music, Widgets and Daily Controls]].
+
 Trail Mate now brings together device-held identity, decentralized Geocaching,
 and KML trail sharing. The browser uses a connected device as its author: plug
 it in over USB, edit configuration or outdoor content, and authorize signatures
@@ -16,11 +29,12 @@ to find shared trails.
 
 For device-side route calculation, saved navigation plans, POI endpoint search,
 the separate Map Menu/Team menus and touch Help dismissal, see
-[[24. Offline Navigation and Map Controls]]. Its latest firmware changes still
-require physical acceptance.
+[[24. Offline Navigation and Map Controls]]. Wio L2 navigation and menu acceptance
+is complete; other boards retain their own hardware-validation status.
 
-**Release status:** these new guides describe the 1.0.0 candidate. Final hardware
-publication acceptance and the public Device/Tracks pages are still pending.
+**Release delivery:** these guides describe the 1.0.0 feature set. Hardware
+acceptance is recorded per board; published firmware and installation files are
+listed on the release page.
 The global discovery catalog described in the trail guide contains 251
 country/region parents and 4,596 first-level administrative units. Check
 [Releases](https://github.com/vicliu624/trail-mate/releases) for published firmware.

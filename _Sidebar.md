@@ -43,3 +43,4 @@
 - [[22. Web Device Management]]
 - [[23. Device Identity and Sharing Privacy]]
 - [[24. Offline Navigation and Map Controls]]
+- [[25. Music, Widgets and Daily Controls]]
