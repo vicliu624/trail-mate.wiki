@@ -2,6 +2,11 @@
 
 **Language:** English.
 
+**Trail Mate 1.0.0 is published as the first stable firmware release.**
+Get the [release notes and board-specific files](https://github.com/vicliu624/trail-mate/releases/tag/v1.0.0),
+or use the [browser installer](https://vicliu624.github.io/trail-mate/).
+The support guide records which features and hardware checks apply to each board.
+
 ## Start with an offline route
 
 Trail Mate 1.0.0 combines maps, route planning and field messaging on a handheld.
@@ -15,29 +20,13 @@ trails under your device identity. Those workflows are explained in
 [[23. Device Identity and Sharing Privacy]]. For the new widget screen, Pager
 keys, MP3 playback and radio/brightness controls, see [[25. Music, Widgets and Daily Controls]].
 
-Trail Mate now brings together device-held identity, decentralized Geocaching,
-and KML trail sharing. The browser uses a connected device as its author: plug
-it in over USB, edit configuration or outdoor content, and authorize signatures
-without registering a website account. The computer carries browser Reticulum
-traffic; the device's selected chat/RF protocol does not determine this access.
-
-Start with [[21. Trails and Decentralized Sharing]], [[22. Web Device Management]],
-and [[23. Device Identity and Sharing Privacy]] for the new workflows. Your own
-drafts and device recordings remain distinct from trails shared by other authors.
-Use the map, directory-supplied administrative regions, or a copied publication ID
-to find shared trails.
-
-For device-side route calculation, saved navigation plans, POI endpoint search,
-the separate Map Menu/Team menus and touch Help dismissal, see
-[[24. Offline Navigation and Map Controls]]. Wio L2 navigation and menu acceptance
-is complete; other boards retain their own hardware-validation status.
-
-**Release delivery:** these guides describe the 1.0.0 feature set. Hardware
-acceptance is recorded per board; published firmware and installation files are
-listed on the release page.
-The global discovery catalog described in the trail guide contains 251
-country/region parents and 4,596 first-level administrative units. Check
-[Releases](https://github.com/vicliu624/trail-mate/releases) for published firmware.
+Connect USB when you want a larger editor. The device proves its author identity
+and signs the content you authorize; the computer carries browser Reticulum
+traffic. No website account or change to the device's chat/RF protocol is needed.
+Your drafts and device recordings stay separate from other authors' shared trails.
+Find shared content using the map, an administrative region or a copied object ID.
+The discovery catalog covers 251 country/region parents and 4,596 first-level
+administrative units.
 
 Independent directories and portable files reduce reliance on one account
 platform. Public routes, recording times and author identities can still be
@@ -47,9 +36,12 @@ For third-party geocaching clients, publishers and directory operators, see [[20
 
 For device network access, automatic gateway discovery, persistent failover and TCP IFAC setup, see [[4.1.1 Reticulum Settings|Reticulum Discovery, Gateways and IFAC]].
 
-Trail Mate is an independent MCU-class handheld terminal that is close to a decentralized phone. Anonymous operation, decentralization, offline operation, and TAK awareness are its four core capabilities. Identity, contacts, messages, positioning, offline maps, tracks, markers, and collaboration live on the device; phones, cloud services, and desktop tools are optional rather than prerequisites.
-
-It begins with distrust of an application ecosystem in which identity, communication, location, relationships, and behavior accumulate inside a few platforms. People are asked to extend more trust while receiving less ability to observe, challenge, or leave. Trail Mate reduces the number of centers required for basic communication and returns part of digital ownership and decision-making to the person carrying the edge device. See [[0. Why This Exists#Why We Built It|Why We Built It]].
+Identity, contacts, messages, GNSS, offline maps and local records stay available
+on the handheld. Supported devices provide direct controls for field messaging
+and team awareness; basic operation does not require a companion phone.
+Center, browser tools and independently operated services help with preparation
+and sharing when you choose to use them. See [[0. Why This Exists#Why We Built It|Why We Built It]]
+for the project's motivation.
 
 ## Three Questions First
 
