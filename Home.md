@@ -2,14 +2,27 @@
 
 **Language:** English.
 
-**Trail Mate 1.0.0 is published as the first stable firmware release.**
-Get the [release notes and board-specific files](https://github.com/vicliu624/trail-mate/releases/tag/v1.0.0),
+**Trail Mate 1.0.1 restores USB browser management on Pager and T-Deck.**
+Get the [release notes and board-specific files](https://github.com/vicliu624/trail-mate/releases/tag/v1.0.1),
 or use the [browser installer](https://vicliu624.github.io/trail-mate/).
 The support guide records which features and hardware checks apply to each board.
 
-## Start with an offline route
+## Privacy is the starting point
 
-Trail Mate 1.0.0 combines maps, route planning and field messaging on a handheld.
+Trail Mate reduces the personal information a platform needs to hold. The Web
+tools require no real-name, phone or email account profile. Device-held keys
+prove authorship; contacts, conversations and unshared tracks stay on your own
+hardware and storage. Independent gateways and directories let you choose whom
+to depend on, without making one platform the owner of your identity and entire
+private history.
+
+Pseudonymous identity is useful without being untraceable: repeated public keys
+can link publications, and public locations and timestamps remain public. See
+[[23. Device Identity and Sharing Privacy]] for the concrete boundaries.
+
+## Carry an offline route
+
+Trail Mate combines maps, route planning and field messaging on a handheld.
 Prepare the area in Center, choose an origin and destination in Tracker, save a
 `.tmroute` plan, then follow it in Map without an Internet connection. See
 [[24. Offline Navigation and Map Controls]] for the full workflow and board limits.
